@@ -1,0 +1,6 @@
+{
+  "name": "RommieCart",
+  "description": "Shared household shopping and grocery coordination app with serene minimalist design.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
